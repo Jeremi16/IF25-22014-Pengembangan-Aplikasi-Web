@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# keluaran grader saat dijalankan lokal
+hasil/
+rekap/
+app/src/__rubrik__/
+grader/daftar-kelas.json
+
+# bukti Tugas 3 (hanya untuk PDF, tidak di-commit)
+bukti/
+api/diagram-tabel.png
